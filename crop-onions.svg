@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bgOnion" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEFCE8" />
+      <stop offset="55%" stop-color="#E6F4EA" />
+      <stop offset="100%" stop-color="#B7E4C7" />
+    </linearGradient>
+    <radialGradient id="redOnion" cx="35%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#E879F9" />
+      <stop offset="40%" stop-color="#9D174D" />
+      <stop offset="100%" stop-color="#500724" />
+    </radialGradient>
+    <radialGradient id="goldOnion" cx="35%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="45%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#78350F" />
+    </radialGradient>
+    <linearGradient id="basketGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DDB892" />
+      <stop offset="100%" stop-color="#9C6644" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgOnion)" />
+  <rect x="0" y="400" width="800" height="200" fill="#B08968" />
+
+  <!-- Woven Harvest Basket -->
+  <path d="M110 330 Q400 375 690 330 L640 520 Q400 555 160 520 Z" fill="url(#basketGrad)" stroke="#7F5539" stroke-width="5" />
+  <g stroke="#7F5539" stroke-width="4" opacity="0.45" fill="none">
+    <path d="M130 375 Q400 415 670 375" />
+    <path d="M142 425 Q400 465 658 425" />
+    <path d="M154 475 Q400 510 646 475" />
+  </g>
+
+  <!-- Onion Bulbs Pile -->
+  <!-- Back Golden Onions -->
+  <g>
+    <path d="M245 205 Q255 225 295 255 Q318 305 245 340 Q172 305 195 255 Q235 225 245 205 Z" fill="url(#goldOnion)" />
+    <path d="M555 205 Q565 225 605 255 Q628 305 555 340 Q482 305 505 255 Q545 225 555 205 Z" fill="url(#goldOnion)" />
+    <path d="M400 170 Q412 195 458 232 Q488 292 400 336 Q312 292 342 232 Q388 195 400 170 Z" fill="url(#redOnion)" />
+  </g>
+
+  <!-- Front Onions -->
+  <g>
+    <path d="M305 220 Q316 244 365 280 Q395 342 305 382 Q215 342 245 280 Q294 244 305 220 Z" fill="url(#redOnion)" />
+    <path d="M490 222 Q502 246 550 282 Q580 342 490 382 Q400 342 430 282 Q478 246 490 222 Z" fill="url(#redOnion)" />
+    <path d="M398 245 Q410 270 460 308 Q490 368 398 404 Q306 368 336 308 Q386 270 398 245 Z" fill="url(#goldOnion)" />
+  </g>
+
+  <!-- Papery Veins & Highlights -->
+  <g stroke="#FFFFFF" stroke-width="2.5" opacity="0.28" fill="none">
+    <path d="M305 232 Q272 295 305 372" />
+    <path d="M398 258 Q368 320 398 394" />
+    <path d="M490 234 Q462 298 490 372" />
+  </g>
+</svg>

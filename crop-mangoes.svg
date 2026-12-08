@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bgMango" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECFDF5" />
+      <stop offset="55%" stop-color="#D1FAE5" />
+      <stop offset="100%" stop-color="#6EE7B7" />
+    </linearGradient>
+    <radialGradient id="mangoRipe1" cx="32%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="35%" stop-color="#F59E0B" />
+      <stop offset="72%" stop-color="#EA580C" />
+      <stop offset="100%" stop-color="#9A3412" />
+    </radialGradient>
+    <radialGradient id="mangoRipe2" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </radialGradient>
+    <linearGradient id="orchardCrate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C68B59" />
+      <stop offset="100%" stop-color="#7F5539" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgMango)" />
+  <circle cx="640" cy="115" r="90" fill="#FEF08A" opacity="0.45" />
+
+  <!-- Harvest Table & Crate -->
+  <rect x="0" y="395" width="800" height="205" fill="#A47148" />
+  <rect x="105" y="315" width="590" height="195" rx="14" fill="url(#orchardCrate)" stroke="#583101" stroke-width="4" />
+  <rect x="125" y="335" width="550" height="40" rx="5" fill="#DDB892" opacity="0.7" />
+  <rect x="125" y="387" width="550" height="40" rx="5" fill="#B08968" opacity="0.85" />
+  <rect x="125" y="439" width="550" height="40" rx="5" fill="#8B5E34" opacity="0.9" />
+
+  <!-- Orchard Mango Leaves -->
+  <g fill="#15803D">
+    <path d="M180 285 Q240 200 320 265 Q245 305 180 285 Z" />
+    <path d="M620 285 Q560 200 480 265 Q555 305 620 285 Z" />
+    <path d="M350 220 Q400 140 450 220 Q400 250 350 220 Z" />
+  </g>
+
+  <!-- Ripe Mangoes -->
+  <g>
+    <!-- Back Left Mango -->
+    <path d="M215 265 C215 215 295 205 320 258 C340 302 315 352 260 352 C218 352 215 305 215 265 Z" fill="url(#mangoRipe2)" />
+    <!-- Back Right Mango -->
+    <path d="M480 258 C505 205 585 215 585 265 C585 305 582 352 540 352 C485 352 460 302 480 258 Z" fill="url(#mangoRipe1)" />
+    <!-- Center Hero Mango -->
+    <path d="M340 232 C355 182 448 182 464 242 C480 302 445 362 396 362 C345 362 325 288 340 232 Z" fill="url(#mangoRipe1)" />
+    <!-- Front Left & Right -->
+    <path d="M265 290 C285 245 365 255 375 312 C382 356 340 384 295 378 C258 372 250 325 265 290 Z" fill="url(#mangoRipe1)" />
+    <path d="M430 308 C440 252 522 246 538 295 C552 336 530 378 486 380 C442 382 422 350 430 308 Z" fill="url(#mangoRipe2)" />
+  </g>
+
+  <!-- Glossy Highlights -->
+  <g fill="#FFFBEB" opacity="0.48">
+    <ellipse cx="385" cy="235" rx="16" ry="30" transform="rotate(-18 385 235)" />
+    <ellipse cx="298" cy="300" rx="13" ry="24" transform="rotate(-15 298 300)" />
+    <ellipse cx="475" cy="298" rx="13" ry="24" transform="rotate(14 475 298)" />
+  </g>
+</svg>

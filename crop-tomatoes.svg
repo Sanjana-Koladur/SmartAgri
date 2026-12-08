@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bgTomato" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D8F3DC" />
+      <stop offset="55%" stop-color="#95D5B2" />
+      <stop offset="100%" stop-color="#52B788" />
+    </linearGradient>
+    <radialGradient id="tomatoSkin1" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FF7B7B" />
+      <stop offset="35%" stop-color="#EF233C" />
+      <stop offset="85%" stop-color="#B91C1C" />
+      <stop offset="100%" stop-color="#7F1D1D" />
+    </radialGradient>
+    <radialGradient id="tomatoSkin2" cx="32%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#FCA5A5" />
+      <stop offset="40%" stop-color="#DC2626" />
+      <stop offset="100%" stop-color="#991B1B" />
+    </radialGradient>
+    <linearGradient id="woodBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4A373" />
+      <stop offset="100%" stop-color="#9C6644" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgTomato)" />
+  <circle cx="140" cy="110" r="85" fill="#FFFFFF" opacity="0.25" />
+  <circle cx="670" cy="130" r="110" fill="#FEF3C7" opacity="0.3" />
+
+  <!-- Rustic Wood Table & Crate -->
+  <rect x="0" y="380" width="800" height="220" fill="url(#woodBase)" />
+  <rect x="90" y="310" width="620" height="210" rx="16" fill="#7F5539" stroke="#583101" stroke-width="4" />
+  <rect x="112" y="330" width="576" height="45" rx="6" fill="#B08968" />
+  <rect x="112" y="386" width="576" height="45" rx="6" fill="#9C6644" />
+  <rect x="112" y="442" width="576" height="45" rx="6" fill="#8A5A3B" />
+
+  <!-- Fresh Leafy Backing -->
+  <g fill="#2D6A4F">
+    <ellipse cx="210" cy="290" rx="70" ry="35" transform="rotate(-22 210 290)" />
+    <ellipse cx="590" cy="295" rx="75" ry="34" transform="rotate(20 590 295)" />
+    <ellipse cx="400" cy="235" rx="85" ry="36" />
+  </g>
+
+  <!-- Cluster of Vine Tomatoes -->
+  <!-- Back Row -->
+  <g>
+    <ellipse cx="245" cy="275" rx="74" ry="66" fill="url(#tomatoSkin2)" />
+    <ellipse cx="400" cy="255" rx="82" ry="74" fill="url(#tomatoSkin1)" />
+    <ellipse cx="555" cy="275" rx="76" ry="68" fill="url(#tomatoSkin2)" />
+  </g>
+  <!-- Front Row -->
+  <g>
+    <ellipse cx="305" cy="332" rx="86" ry="76" fill="url(#tomatoSkin1)" />
+    <ellipse cx="485" cy="335" rx="84" ry="74" fill="url(#tomatoSkin1)" />
+    <ellipse cx="395" cy="355" rx="78" ry="68" fill="url(#tomatoSkin2)" />
+  </g>
+
+  <!-- Glossy Highlights -->
+  <g fill="#FFFFFF" opacity="0.45">
+    <ellipse cx="275" cy="298" rx="18" ry="9" transform="rotate(-28 275 298)" />
+    <ellipse cx="370" cy="218" rx="16" ry="8" transform="rotate(-22 370 218)" />
+    <ellipse cx="456" cy="302" rx="17" ry="9" transform="rotate(-25 456 302)" />
+    <ellipse cx="528" cy="240" rx="14" ry="7" transform="rotate(-24 528 240)" />
+  </g>
+
+  <!-- Green Tomato Calyxes & Vines -->
+  <g stroke="#1B4332" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M245 215 Q340 165 405 186 T555 212" />
+    <path d="M305 260 L305 232" />
+    <path d="M485 264 L485 236" />
+  </g>
+  <g fill="#15803D">
+    <path d="M305 266 l-18 -10 l14 14 l-14 12 l18 -6 l16 10 l-6 -14 l16 -10 l-18 4 z" />
+    <path d="M400 192 l-18 -10 l14 14 l-14 12 l18 -6 l16 10 l-6 -14 l16 -10 l-18 4 z" />
+    <path d="M485 268 l-18 -10 l14 14 l-14 12 l18 -6 l16 10 l-6 -14 l16 -10 l-18 4 z" />
+  </g>
+</svg>

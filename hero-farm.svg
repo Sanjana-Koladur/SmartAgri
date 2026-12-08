@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A4D36" />
+      <stop offset="45%" stop-color="#2D6A4F" />
+      <stop offset="78%" stop-color="#74A57F" />
+      <stop offset="100%" stop-color="#E9C46A" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="72%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#FFF3B0" stop-opacity="0.9" />
+      <stop offset="35%" stop-color="#F4D35E" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#F4D35E" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B5E44" />
+      <stop offset="100%" stop-color="#1B4332" />
+    </linearGradient>
+    <linearGradient id="hillMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3A7D56" />
+      <stop offset="100%" stop-color="#1E5238" />
+    </linearGradient>
+    <linearGradient id="fieldFront" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D6A4F" />
+      <stop offset="55%" stop-color="#1B4332" />
+      <stop offset="100%" stop-color="#0F2D1F" />
+    </linearGradient>
+    <linearGradient id="woodCrate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A47148" />
+      <stop offset="100%" stop-color="#6F4518" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#sky)" />
+  <rect width="1600" height="900" fill="url(#sunGlow)" />
+
+  <!-- Soft Sunlight Rays -->
+  <circle cx="1152" cy="288" r="88" fill="#FFF7D6" opacity="0.85" />
+  <circle cx="1152" cy="288" r="145" fill="#FDE68A" opacity="0.25" />
+
+  <!-- Distant Rolling Hills -->
+  <path d="M0 470 Q320 380 680 440 T1600 410 L1600 900 L0 900 Z" fill="url(#hillFar)" opacity="0.92" />
+  <path d="M0 530 Q420 440 880 510 T1600 480 L1600 900 L0 900 Z" fill="url(#hillMid)" />
+
+  <!-- Terraced Crop Rows -->
+  <path d="M0 590 Q460 510 1020 580 T1600 545 L1600 900 L0 900 Z" fill="url(#fieldFront)" />
+  <g stroke="#52B788" stroke-width="5" fill="none" opacity="0.35">
+    <path d="M0 645 Q480 565 1060 635 T1600 600" />
+    <path d="M0 690 Q480 610 1080 680 T1600 645" />
+    <path d="M0 738 Q500 660 1120 725 T1600 695" />
+    <path d="M0 790 Q520 715 1160 778 T1600 750" />
+    <path d="M0 845 Q540 775 1200 835 T1600 810" />
+  </g>
+
+  <!-- Stylized Crop Foliage Clusters on Hills -->
+  <g fill="#40916C" opacity="0.55">
+    <circle cx="960" cy="565" r="24" />
+    <circle cx="995" cy="570" r="28" />
+    <circle cx="1035" cy="562" r="22" />
+    <circle cx="1220" cy="592" r="28" />
+    <circle cx="1260" cy="596" r="32" />
+    <circle cx="1305" cy="588" r="25" />
+  </g>
+
+  <!-- Foreground Harvest Crates (Right Side) -->
+  <g transform="translate(1060, 620)">
+    <!-- Back Crate Produce -->
+    <circle cx="120" cy="40" r="34" fill="#DC2626" />
+    <circle cx="165" cy="34" r="36" fill="#EF4444" />
+    <circle cx="215" cy="42" r="34" fill="#B91C1C" />
+    <circle cx="265" cy="36" r="35" fill="#EA580C" />
+    <circle cx="310" cy="44" r="32" fill="#F59E0B" />
+    <path d="M85 45 Q130 5 180 35 Q230 0 285 35 Q325 10 355 45 Z" fill="#15803D" opacity="0.65" />
+
+    <!-- Wooden Crate -->
+    <rect x="75" y="45" width="285" height="150" rx="10" fill="url(#woodCrate)" stroke="#583101" stroke-width="4" />
+    <rect x="85" y="65" width="265" height="24" rx="4" fill="#BC8A5F" opacity="0.8" />
+    <rect x="85" y="102" width="265" height="24" rx="4" fill="#A47148" opacity="0.85" />
+    <rect x="85" y="139" width="265" height="24" rx="4" fill="#8B5E34" opacity="0.9" />
+  </g>
+
+  <!-- Soft Ambient Bokeh -->
+  <g fill="#FEF08A" opacity="0.22">
+    <circle cx="920" cy="210" r="18" />
+    <circle cx="1360" cy="240" r="26" />
+    <circle cx="1440" cy="360" r="16" />
+    <circle cx="1010" cy="380" r="12" />
+  </g>
+</svg>

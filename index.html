@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Farm to Fork — AI-powered direct farmer-to-buyer marketplace connecting farmers with consumers, retailers, restaurants, supermarkets, and bulk buyers for fair prices and better profits." />
+  <title>Farm to Fork | Direct Farmer-to-Buyer Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=3" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Farm to Fork Home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="10" fill="#1E6B43" />
+            <path
+              d="M20 30V16M20 16C20 11.5 23.5 8.5 28.5 8.5C28.5 13.5 25.5 16.5 20 16.5M20 19C20 14.5 16.5 11.5 11.5 11.5C11.5 16.5 14.5 19.5 20 19.5"
+              stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="20" cy="30" r="2" fill="#A7F3D0" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Farm to Fork</span>
+          <span class="brand-tag">Direct Harvest Marketplace</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav"
+        aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#marketplace" class="nav-link">Marketplace</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#ai-features" class="nav-link">AI Features</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button type="button" class="btn btn-ghost" data-open-modal="login">
+            Login
+          </button>
+          <button type="button" class="btn btn-primary" data-open-modal="register" data-role="general">
+            Register
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-media" aria-hidden="true">
+        <img src="images/hero-farm.svg" alt="Sunlit green agricultural fields with freshly harvested vegetable crates"
+          class="hero-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          <span>Direct Farmer-to-Buyer Marketplace &bull; Frontend Preview</span>
+        </div>
+
+        <h1 class="hero-title">
+          From Farmers to Consumers &ndash; Fair Prices, Better Profits.
+        </h1>
+
+        <p class="hero-description">
+          Farm to Fork connects growers directly with individual consumers, local
+          retailers, restaurants, supermarkets, and bulk buyers. By removing
+          unnecessary middlemen, farmers earn higher returns on every harvest while
+          buyers receive fresher produce at fair, transparent prices.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#marketplace" class="btn btn-primary btn-lg">
+            Explore Marketplace
+          </a>
+          <button type="button" class="btn btn-light btn-lg" data-open-modal="register" data-role="farmer">
+            Join as a Farmer
+          </button>
+          <button type="button" class="btn btn-outline-light btn-lg" data-open-modal="register" data-role="buyer">
+            Join as a Buyer
+          </button>
+        </div>
+
+        <ul class="hero-highlights" aria-label="Key platform principles">
+          <li class="hero-highlight-item">
+            <span class="highlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </span>
+            <span>Direct Farm-to-Buyer Trade</span>
+          </li>
+          <li class="hero-highlight-item">
+            <span class="highlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" />
+                <path d="M12 18V6" />
+              </svg>
+            </span>
+            <span>No Unnecessary Middlemen</span>
+          </li>
+          <li class="hero-highlight-item">
+            <span class="highlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" />
+              </svg>
+            </span>
+            <span>AI-Powered Insights (Planned)</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-about" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-image-frame">
+            <img src="images/about-direct.svg" alt="Farmer handing freshly harvested produce directly to a local buyer"
+              loading="lazy" />
+          </div>
+          <div class="about-callout-card">
+            <span class="callout-label">Why Direct Trade Matters</span>
+            <p class="callout-text">
+              Shorter supply chains protect farmer margins and bring fresher harvests
+              straight to kitchens, shelves, and wholesale buyers.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-eyebrow">About Farm to Fork</span>
+          <h2 class="section-title">
+            Removing Unnecessary Middlemen from Fresh Produce Trade
+          </h2>
+          <p class="lead-text">
+            In traditional agricultural markets, fresh crops pass through layers of
+            brokers, aggregators, and intermediaries before reaching buyers. Each
+            handoff increases costs, reduces transparency, and delays delivery.
+          </p>
+          <p class="body-text">
+            Farmers often bear the risk of growing the crop yet receive only a
+            fraction of the final retail price. Meanwhile, consumers, restaurants,
+            retailers, supermarkets, and bulk buyers pay inflated rates with limited
+            visibility into harvest origin or farm-gate value.
+          </p>
+          <p class="body-text">
+            <strong>Farm to Fork</strong> bridges this gap directly. Our platform is
+            designed to give growers a clear digital storefront to showcase their
+            harvests and connect directly with verified buyers &mdash; enabling fair
+            negotiation, fresher deliveries, and stronger rural livelihoods.
+          </p>
+
+          <div class="about-comparison">
+            <div class="comparison-box comparison-old">
+              <h3>Traditional Chain</h3>
+              <p>Farmer &rarr; Broker &rarr; Wholesaler &rarr; Distributor &rarr; Buyer</p>
+              <span class="comparison-note">Lower farmer profits &amp; higher buyer prices</span>
+            </div>
+            <div class="comparison-box comparison-new">
+              <h3>Farm to Fork</h3>
+              <p>Farmer &rarr; Direct Marketplace &rarr; Consumer / Business Buyer</p>
+              <span class="comparison-note">Fair farm-gate pricing &amp; fresher produce</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section section-tinted" id="how-it-works">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-eyebrow">Simple 3-Step Process</span>
+          <h2 class="section-title">How Farm to Fork Works</h2>
+          <p class="section-subtitle">
+            Built to keep agricultural trade straightforward for both rural growers
+            and modern buyers.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <div class="step-top">
+              <span class="step-number">01</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="step-title">Farmers list their produce.</h3>
+            <p class="step-description">
+              Farmers publish available crops, harvest quantities, farm location, and
+              indicative pricing directly on the marketplace without broker fees.
+            </p>
+          </article>
+
+          <article class="step-card reveal">
+            <div class="step-top">
+              <span class="step-number">02</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="step-title">Buyers discover and contact farmers.</h3>
+            <p class="step-description">
+              Consumers, restaurants, retailers, supermarkets, and bulk buyers browse
+              fresh listings by crop or region and reach out to farmers directly.
+            </p>
+          </article>
+
+          <article class="step-card reveal">
+            <div class="step-top">
+              <span class="step-number">03</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+                  <path
+                    d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+                  <path d="m21 3 1 11h-2" />
+                  <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+                  <path d="M3 4h8" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="step-title">Both parties agree on price and complete orders.</h3>
+            <p class="step-description">
+              Farmers and buyers finalize fair terms together and coordinate order
+              pickup or delivery with full transparency on both sides.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marketplace Preview Section -->
+    <section class="section" id="marketplace">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header-top">
+            <div>
+              <span class="section-eyebrow">Marketplace Preview</span>
+              <h2 class="section-title">Fresh Produce Listings</h2>
+            </div>
+            <span class="demo-pill" role="note">
+              <span class="demo-pill-dot" aria-hidden="true"></span>
+              Demonstration Content Only
+            </span>
+          </div>
+          <p class="section-subtitle">
+            Explore how direct crop listings will appear to buyers on Farm to Fork.
+          </p>
+        </div>
+
+        <!-- Explicit Demonstration Data Banner -->
+        <div class="demo-banner reveal" role="region" aria-label="Demonstration data notice">
+          <div class="demo-banner-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="16" x2="12" y2="12" />
+              <line x1="12" y1="8" x2="12.01" y2="8" />
+            </svg>
+          </div>
+          <div class="demo-banner-text">
+            <strong>Sample Demonstration Data:</strong> All crop listings, farmer
+            names, locations, quantities, and indicative prices below are sample
+            frontend placeholder data for visual demonstration. Live listings and
+            orders will be connected in later backend phases.
+          </div>
+        </div>
+
+        <!-- Frontend Filter Controls -->
+        <div class="marketplace-controls reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Filter sample crops by category">
+            <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-filter="all">
+              All Sample Crops
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="vegetables">
+              Vegetables
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="fruits">
+              Fruits
+            </button>
+          </div>
+
+          <div class="search-box">
+            <label for="crop-search" class="sr-only">Search sample crops or locations</label>
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input type="search" id="crop-search" class="search-input"
+              placeholder="Search crop, farmer, or location..." />
+          </div>
+        </div>
+
+        <!-- Sample Crop Cards -->
+        <div class="crop-grid" id="crop-grid">
+          <!-- Tomatoes -->
+          <article class="crop-card reveal" data-category="vegetables"
+            data-search="tomatoes ramesh patel greenfield valley vegetables">
+            <div class="crop-image-wrap">
+              <img src="images/crop-tomatoes.svg" alt="Fresh ripe red vine tomatoes in a wooden harvest crate"
+                class="crop-image" loading="lazy" />
+              <span class="crop-demo-badge">Sample Listing</span>
+              <span class="crop-category-badge">Vegetables</span>
+            </div>
+            <div class="crop-body">
+              <div class="crop-header">
+                <h3 class="crop-title">Tomatoes</h3>
+                <span class="crop-price" data-price-inr="32" data-price-unit="kg">₹32<small>/kg
+                    (Indicative)</small></span>
+              </div>
+              <dl class="crop-meta">
+                <div class="crop-meta-row">
+                  <dt>Sample Farmer</dt>
+                  <dd>Ramesh Patel <span class="demo-tag">(Demo)</span></dd>
+                </div>
+                <div class="crop-meta-row">
+                  <dt>Location</dt>
+                  <dd>Greenfield Valley</dd>
+                </div>
+                <div class="crop-meta-row">
+                  <dt>Quantity</dt>
+                  <dd>450 kg available</dd>
+                </div>
+              </dl>
+              <button type="button" class="btn btn-outline-primary btn-block crop-detail-btn" data-crop="tomatoes">
+                View Sample Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Onions -->
+          <article class="crop-card reveal" data-category="vegetables"
+            data-search="onions sunita deshmukh oakridge county vegetables">
+            <div class="crop-image-wrap">
+              <img src="images/crop-onions.svg" alt="Freshly harvested golden and red onions in a woven farm basket"
+                class="crop-image" loading="lazy" />
+              <span class="crop-demo-badge">Sample Listing</span>
+              <span class="crop-category-badge">Vegetables</span>
+            </div>
+            <div class="crop-body">
+              <div class="crop-header">
+                <h3 class="crop-title">Onions</h3>
+                <span class="crop-price" data-price-inr="2400" data-price-unit="quintal">₹2,400<small>/quintal
+                    (Indicative)</small></span>
+              </div>
+              <dl class="crop-meta">
+                <div class="crop-meta-row">
+                  <dt>Sample Farmer</dt>
+                  <dd>Sunita Deshmukh <span class="demo-tag">(Demo)</span></dd>
+                </div>
+                <div class="crop-meta-row">
+                  <dt>Location</dt>
+                  <dd>Oakridge County</dd>
+                </div>
+                <div class="crop-meta-row">
+                  <dt>Quantity</dt>
+                  <dd>1,200 kg (12 quintals)</dd>
+                </div>
+              </dl>
+              <button type="button" class="btn btn-outline-primary btn-block crop-detail-btn" data-crop="onions">
+                View Sample Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Potatoes -->
+          <article class="crop-card reveal" data-category="vegetables"
+            data-search="potatoes harpreet singh riverbend plains vegetables">
+            <div class="crop-image-wrap">
+              <img src="images/crop-potatoes.svg"
+                alt="Freshly harvested golden potatoes in a burlap sack and wooden crate" class="crop-image"
+                loading="lazy" />
+              <span class="crop-demo-badge">Sample Listing</span>
+              <span class="crop-category-badge">Vegetables</span>
+            </div>
+            <div class="crop-body">
+              <div class="crop-header">
+                <h3 class="crop-title">Potatoes</h3>
+                <span class="crop-price" data-price-inr="1800" data-price-unit="quintal">₹1,800<small>/quintal
+                    (Indicative)</small></span>
+              </div>
+              <dl class="crop-meta">
+                <div class="crop-meta-row">
+                  <dt>Sample Farmer</dt>
+                  <dd>Harpreet Singh <span class="demo-tag">(Demo)</span></dd>
+                </div>
+                <div class="crop-meta-row">
+                  <dt>Location</dt>
+                  <dd>Riverbend Plains</dd>
+                </div>
+                <div class="crop-meta-row">
+                  <dt>Quantity</dt>
+                  <dd>2,000 kg (20 quintals)</dd>
+                </div>
+              </dl>
+              <button type="button" class="btn btn-outline-primary btn-block crop-detail-btn" data-crop="potatoes">
+                View Sample Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Mangoes -->
+          <article class="crop-card reveal" data-category="fruits"
+            data-search="mangoes lakshmi rao suncrest orchards fruits">
+            <div class="crop-image-wrap">
+              <img src="images/crop-mangoes.svg" alt="Ripe golden and blush-red mangoes arranged in a harvest crate"
+                class="crop-image" loading="lazy" />
+              <span class="crop-demo-badge">Sample Listing</span>
+              <span class="crop-category-badge">Fruits</span>
+            </div>
+            <div class="crop-body">
+              <div class="crop-header">
+                <h3 class="crop-title">Mangoes</h3>
+                <span class="crop-price" data-price-inr="120" data-price-unit="kg">₹120<small>/kg
+                    (Indicative)</small></span>
+              </div>
+              <dl class="crop-meta">
+                <div class="crop-meta-row">
+                  <dt>Sample Farmer</dt>
+                  <dd>Lakshmi Rao <span class="demo-tag">(Demo)</span></dd>
+                </div>
+                <div class="crop-meta-row">
+                  <dt>Location</dt>
+                  <dd>Suncrest Orchards</dd>
+                </div>
+                <div class="crop-meta-row">
+                  <dt>Quantity</dt>
+                  <dd>320 kg available</dd>
+                </div>
+              </dl>
+              <button type="button" class="btn btn-outline-primary btn-block crop-detail-btn" data-crop="mangoes">
+                View Sample Details
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-filter-state" id="empty-filter-state" hidden>
+          No sample crops match your current search. Try clearing the search box or
+          selecting "All Sample Crops".
+        </p>
+      </div>
+    </section>
+
+    <!-- AI Features Section -->
+    <section class="section section-ai" id="ai-features">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-eyebrow">Planned Intelligence Layer &bull; Concept Preview</span>
+          <h2 class="section-title">Upcoming AI Features</h2>
+          <p class="section-subtitle">
+            Farm to Fork is being designed with practical AI tools to empower
+            growers and buyers. The capabilities introduced below are planned for
+            future backend and API phases and are not yet active in this frontend
+            preview.
+          </p>
+        </div>
+
+        <div class="ai-grid">
+          <article class="ai-card reveal">
+            <div class="ai-card-header">
+              <span class="ai-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 3v18h18" />
+                  <path d="m19 9-5 5-4-4-3 3" />
+                </svg>
+              </span>
+              <span class="ai-status-tag">Planned Concept</span>
+            </div>
+            <h3 class="ai-title">AI Smart Price Suggestions</h3>
+            <p class="ai-description">
+              Designed to analyze regional demand, harvest seasonality, and market
+              benchmarks so farmers can set competitive yet profitable asking prices.
+            </p>
+          </article>
+
+          <article class="ai-card reveal">
+            <div class="ai-card-header">
+              <span class="ai-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </span>
+              <span class="ai-status-tag">Planned Concept</span>
+            </div>
+            <h3 class="ai-title">AI Buyer-Farmer Matching</h3>
+            <p class="ai-description">
+              Planned recommendation engine to pair harvested crop volumes with
+              nearby consumers, restaurants, supermarkets, and bulk buyers.
+            </p>
+          </article>
+
+          <article class="ai-card reveal">
+            <div class="ai-card-header">
+              <span class="ai-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                  <line x1="12" y1="19" x2="12" y2="22" />
+                </svg>
+              </span>
+              <span class="ai-status-tag">Planned Concept</span>
+            </div>
+            <h3 class="ai-title">AI Voice Assistant</h3>
+            <p class="ai-description">
+              Future voice-guided workflow allowing farmers to list crops, update
+              quantities, and review buyer inquiries using natural speech.
+            </p>
+          </article>
+
+          <article class="ai-card reveal">
+            <div class="ai-card-header">
+              <span class="ai-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </span>
+              <span class="ai-status-tag">Planned Concept</span>
+            </div>
+            <h3 class="ai-title">AI Crop Quality Assistant</h3>
+            <p class="ai-description">
+              Conceptual produce assessment support to help farmers document crop
+              grade and freshness consistently for remote buyer confidence.
+            </p>
+          </article>
+
+          <article class="ai-card reveal">
+            <div class="ai-card-header">
+              <span class="ai-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect width="16" height="20" x="4" y="2" rx="2" />
+                  <line x1="8" x2="16" y1="6" y2="6" />
+                  <line x1="16" x2="16" y1="14" y2="18" />
+                  <path d="M16 10h.01" />
+                  <path d="M12 10h.01" />
+                  <path d="M8 10h.01" />
+                  <path d="M12 14h.01" />
+                  <path d="M8 14h.01" />
+                  <path d="M12 18h.01" />
+                  <path d="M8 18h.01" />
+                </svg>
+              </span>
+              <span class="ai-status-tag">Planned Concept</span>
+            </div>
+            <h3 class="ai-title">AI Profit Calculator</h3>
+            <p class="ai-description">
+              Planned estimator to help growers compare net earnings from direct
+              marketplace orders against traditional intermediary sales channels.
+            </p>
+          </article>
+
+          <article class="ai-card reveal">
+            <div class="ai-card-header">
+              <span class="ai-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+                </svg>
+              </span>
+              <span class="ai-status-tag">Planned Concept</span>
+            </div>
+            <h3 class="ai-title">AI Weather Intelligence</h3>
+            <p class="ai-description">
+              Upcoming localized forecast alerts and harvest-window guidance aimed at
+              protecting crop quality and reducing post-harvest waste.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Farm to Fork Section -->
+    <section class="section" id="why-farm-to-fork">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-eyebrow">Platform Value</span>
+          <h2 class="section-title">Why Farm to Fork?</h2>
+          <p class="section-subtitle">
+            Built around four core commitments that strengthen every harvest
+            transaction for growers and buyers alike.
+          </p>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card reveal">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+              </svg>
+            </span>
+            <h3>Fair Pricing</h3>
+            <p>
+              Growers keep more of what their crops earn, while buyers pay honest
+              prices free from layered middleman markups.
+            </p>
+          </article>
+
+          <article class="why-card reveal">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </span>
+            <h3>Direct Connections</h3>
+            <p>
+              Farmers communicate directly with households, retailers, restaurants,
+              supermarkets, and wholesale bulk buyers.
+            </p>
+          </article>
+
+          <article class="why-card reveal">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+            </span>
+            <h3>Transparency</h3>
+            <p>
+              Clear farm origin, available quantities, and mutually agreed prices
+              ensure trust at every step of the order.
+            </p>
+          </article>
+
+          <article class="why-card reveal">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M2 12h20" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </span>
+            <h3>Better Market Access</h3>
+            <p>
+              Small and mid-sized farms gain visibility beyond local mandis,
+              connecting with steady regional and bulk demand.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="section-cta" id="join">
+      <div class="container">
+        <div class="cta-box reveal">
+          <div class="cta-content">
+            <span class="cta-eyebrow">Be Part of Fairer Food Supply Chains</span>
+            <h2 class="cta-title">
+              Ready to Connect Directly from Farm to Fork?
+            </h2>
+            <p class="cta-description">
+              Whether you grow fresh produce or source crops for your kitchen, store,
+              restaurant, or supermarket, explore how Farm to Fork brings growers and
+              buyers closer together.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <button type="button" class="btn btn-light btn-lg" data-open-modal="register" data-role="farmer">
+              Join as a Farmer
+            </button>
+            <button type="button" class="btn btn-outline-light btn-lg" data-open-modal="register" data-role="buyer">
+              Join as a Buyer
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#home" class="brand footer-brand">
+          <span class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="40" height="40" rx="10" fill="#2A8555" />
+              <path
+                d="M20 30V16M20 16C20 11.5 23.5 8.5 28.5 8.5C28.5 13.5 25.5 16.5 20 16.5M20 19C20 14.5 16.5 11.5 11.5 11.5C11.5 16.5 14.5 19.5 20 19.5"
+                stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="20" cy="30" r="2" fill="#A7F3D0" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Farm to Fork</span>
+            <span class="brand-tag">Direct Farmer-to-Buyer Marketplace</span>
+          </span>
+        </a>
+        <p class="footer-summary">
+          Helping farmers reach consumers, retailers, restaurants, supermarkets, and
+          bulk buyers directly with fair prices and transparent trade.
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <h3 class="footer-heading">Platform</h3>
+        <ul class="footer-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#marketplace">Marketplace Preview</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#ai-features">AI Features</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h3 class="footer-heading">Support &amp; Legal</h3>
+        <ul class="footer-list">
+          <li>
+            <button type="button" class="footer-link-btn" data-open-modal="contact">
+              Contact
+            </button>
+          </li>
+          <li>
+            <button type="button" class="footer-link-btn" data-open-modal="help">
+              Help
+            </button>
+          </li>
+          <li>
+            <button type="button" class="footer-link-btn" data-open-modal="privacy">
+              Privacy Policy
+            </button>
+          </li>
+          <li>
+            <button type="button" class="footer-link-btn" data-open-modal="terms">
+              Terms
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> Farm to Fork. Direct Farmer-to-Buyer Marketplace.</p>
+      <p class="footer-phase-note">
+        Connecting farmers and buyers directly in Indian Rupees (INR).
+      </p>
+    </div>
+  </footer>
+
+  <!-- Accessible Modal Dialog -->
+  <div class="modal-backdrop" id="app-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-badge" id="modal-badge">Farm to Fork</span>
+          <h2 class="modal-title" id="modal-title">Modal Title</h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close dialog">
+          &times;
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" id="modal-confirm-close">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js?v=3"></script>
+</body>
+
+</html>

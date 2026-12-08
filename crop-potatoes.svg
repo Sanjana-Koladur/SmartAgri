@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bgPotato" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECFDF5" />
+      <stop offset="60%" stop-color="#D8F3DC" />
+      <stop offset="100%" stop-color="#95D5B2" />
+    </linearGradient>
+    <radialGradient id="potatoGrad1" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F3D5A5" />
+      <stop offset="55%" stop-color="#C69C6D" />
+      <stop offset="100%" stop-color="#7F5539" />
+    </radialGradient>
+    <radialGradient id="potatoGrad2" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#E6C28E" />
+      <stop offset="55%" stop-color="#B08968" />
+      <stop offset="100%" stop-color="#6C462A" />
+    </radialGradient>
+    <linearGradient id="burlapGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D6B892" />
+      <stop offset="100%" stop-color="#9C7A54" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgPotato)" />
+  <rect x="0" y="405" width="800" height="195" fill="#8D6E63" />
+
+  <!-- Burlap Harvest Sack -->
+  <path d="M135 285 Q400 325 665 285 L685 525 Q400 560 115 525 Z" fill="url(#burlapGrad)" stroke="#6F4E37" stroke-width="4" />
+  <!-- Burlap Fold Rim -->
+  <path d="M125 285 Q400 335 675 285 Q660 250 615 262 Q400 295 185 262 Q140 250 125 285 Z" fill="#C2A37D" stroke="#6F4E37" stroke-width="3" />
+
+  <!-- Harvested Golden Potatoes -->
+  <g>
+    <ellipse cx="265" cy="265" rx="78" ry="54" transform="rotate(-12 265 265)" fill="url(#potatoGrad2)" />
+    <ellipse cx="415" cy="242" rx="84" ry="56" transform="rotate(6 415 242)" fill="url(#potatoGrad1)" />
+    <ellipse cx="545" cy="268" rx="74" ry="52" transform="rotate(14 545 268)" fill="url(#potatoGrad2)" />
+    <ellipse cx="325" cy="308" rx="86" ry="58" transform="rotate(-5 325 308)" fill="url(#potatoGrad1)" />
+    <ellipse cx="485" cy="305" rx="82" ry="56" transform="rotate(8 485 305)" fill="url(#potatoGrad1)" />
+  </g>
+
+  <!-- Subtle Potato Dimples / Earthy Spots -->
+  <g fill="#5C3D24" opacity="0.45">
+    <circle cx="295" cy="295" r="3" />
+    <circle cx="342" cy="322" r="2.5" />
+    <circle cx="410" cy="235" r="3" />
+    <circle cx="468" cy="298" r="3" />
+    <circle cx="515" cy="315" r="2.5" />
+    <circle cx="245" cy="258" r="2.5" />
+  </g>
+
+  <!-- Fresh Leaf Accent -->
+  <g fill="#2D6A4F">
+    <ellipse cx="165" cy="265" rx="38" ry="18" transform="rotate(-28 165 265)" />
+    <ellipse cx="635" cy="265" rx="38" ry="18" transform="rotate(28 635 265)" />
+  </g>
+</svg>
